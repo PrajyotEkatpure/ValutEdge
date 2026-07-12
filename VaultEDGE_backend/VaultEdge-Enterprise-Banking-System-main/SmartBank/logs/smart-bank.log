@@ -1,0 +1,691 @@
+2026-06-06T16:33:08.359+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] b.s.SmartBankManagementSystemApplication : Starting SmartBankManagementSystemApplication using Java 21.0.7 with PID 8868 (D:\yagnesh\JavaProjects\SmartBank-Management-System\SmartBank\target\classes started by Hindu in D:\yagnesh\JavaProjects\SmartBank-Management-System\SmartBank)
+2026-06-06T16:33:08.365+05:30 DEBUG 8868 --- [smartbank-management-system] [restartedMain] b.s.SmartBankManagementSystemApplication : Running with Spring Boot v3.5.7, Spring v6.2.12
+2026-06-06T16:33:08.366+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] b.s.SmartBankManagementSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2026-06-06T16:33:08.421+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-06T16:33:08.421+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-06T16:33:09.387+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-06T16:33:09.463+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 67 ms. Found 4 JPA repository interfaces.
+2026-06-06T16:33:10.134+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-06-06T16:33:10.151+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-06T16:33:10.151+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-06-06T16:33:10.197+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-06T16:33:10.197+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1775 ms
+2026-06-06T16:33:10.368+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-06T16:33:10.443+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2026-06-06T16:33:10.481+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-06T16:33:10.758+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-06T16:33:10.791+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-06T16:33:11.227+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4f942211
+2026-06-06T16:33:11.229+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-06T16:33:11.343+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.45
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-06T16:33:12.330+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-06T16:33:12.492+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-06T16:33:12.841+05:30 DEBUG 8868 --- [smartbank-management-system] [restartedMain] c.b.s.security.JwtAuthenticationFilter   : Filter 'jwtAuthenticationFilter' configured for use
+2026-06-06T16:33:12.902+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-06T16:33:13.827+05:30  WARN 8868 --- [smartbank-management-system] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-06T16:33:14.108+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsServiceImpl
+2026-06-06T16:33:14.208+05:30 DEBUG 8868 --- [smartbank-management-system] [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, JwtAuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-06-06T16:33:14.389+05:30  WARN 8868 --- [smartbank-management-system] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-06-06T16:33:14.564+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-06-06T16:33:14.609+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-06-06T16:33:14.619+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] b.s.SmartBankManagementSystemApplication : Started SmartBankManagementSystemApplication in 6.79 seconds (process running for 7.606)
+2026-06-06T16:33:14.708+05:30 DEBUG 8868 --- [smartbank-management-system] [restartedMain] org.hibernate.SQL                        : 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    limit
+        ?
+2026-06-06T16:33:14.729+05:30  INFO 8868 --- [smartbank-management-system] [restartedMain] com.bank.smartbank.config.DataSeeder     : Admin user already exists
+2026-06-06T16:34:04.391+05:30  INFO 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-06T16:34:04.410+05:30  INFO 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-06T16:34:04.488+05:30  INFO 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 76 ms
+2026-06-06T16:34:04.618+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/admin/loans/all
+2026-06-06T16:34:04.618+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/admin/loans/all
+2026-06-06T16:34:04.744+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/loans/all
+2026-06-06T16:34:05.304+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:05.334+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-06-06T16:34:05.662+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-06-06T16:34:05.666+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-06-06T16:34:05.940+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:05.943+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/loans/all
+2026-06-06T16:34:05.948+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:05.949+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-06-06T16:34:05.953+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-06-06T16:34:05.955+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-06-06T16:34:05.962+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:09.155+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/loans/all
+2026-06-06T16:34:09.163+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:09.164+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-06-06T16:34:09.166+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-06-06T16:34:09.168+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-06-06T16:34:09.177+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:09.181+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/loans/all
+2026-06-06T16:34:09.190+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:09.191+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-06-06T16:34:09.194+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-06-06T16:34:09.198+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-06-06T16:34:09.207+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:22.510+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/admin/loans/all
+2026-06-06T16:34:22.510+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/admin/loans/all
+2026-06-06T16:34:22.519+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/loans/all
+2026-06-06T16:34:22.528+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:22.531+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-06-06T16:34:22.535+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-06-06T16:34:22.537+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-06-06T16:34:22.541+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:22.544+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/loans/all
+2026-06-06T16:34:22.550+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:22.551+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-06-06T16:34:22.553+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-06-06T16:34:22.554+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-06-06T16:34:22.566+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:30.295+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/admin/loans/all
+2026-06-06T16:34:30.295+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/admin/loans/all
+2026-06-06T16:34:30.299+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/loans/all
+2026-06-06T16:34:30.301+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:30.301+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-06-06T16:34:30.302+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-06-06T16:34:30.304+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-06-06T16:34:30.308+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:30.312+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/loans/all
+2026-06-06T16:34:30.315+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:30.316+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-06-06T16:34:30.319+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-06-06T16:34:30.321+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-06-06T16:34:30.326+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:49.682+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/auth/login
+2026-06-06T16:34:49.687+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-06-06T16:34:49.690+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T16:34:49.690+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+2026-06-06T16:34:49.927+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-06T16:34:50.147+05:30  INFO 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] com.bank.smartbank.service.AuthService   : User logged in: d.yagnesh555@gmail.com
+2026-06-06T16:34:50.316+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/accounts
+2026-06-06T16:34:50.321+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/accounts
+2026-06-06T16:34:50.322+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /api/accounts
+2026-06-06T16:34:50.357+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T16:34:50.368+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /api/accounts
+2026-06-06T16:34:50.371+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-06T16:34:50.399+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T16:34:50.413+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    left join
+        users u1_0 
+            on u1_0.id=a1_0.user_id 
+    where
+        u1_0.id=?
+2026-06-06T16:34:50.441+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api/accounts
+2026-06-06T16:34:50.445+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/transactions/ACC20260507120132769/recent
+2026-06-06T16:34:50.446+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T16:34:50.451+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/transactions/ACC20260507120132769/recent
+2026-06-06T16:34:50.452+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /api/accounts
+2026-06-06T16:34:50.455+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-06T16:34:50.460+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T16:34:50.461+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T16:34:50.466+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    left join
+        users u1_0 
+            on u1_0.id=a1_0.user_id 
+    where
+        u1_0.id=?
+2026-06-06T16:34:50.470+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /api/transactions/ACC20260507120132769/recent
+2026-06-06T16:34:50.482+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-06T16:34:50.490+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2026-06-06T16:34:50.500+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2026-06-06T16:34:50.513+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        t1_0.id,
+        t1_0.account_id,
+        t1_0.amount,
+        t1_0.balance_after,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.reference_account,
+        t1_0.transaction_ref,
+        t1_0.type 
+    from
+        transactions t1_0 
+    where
+        t1_0.account_id=? 
+    order by
+        t1_0.created_at desc
+2026-06-06T16:34:50.549+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/transactions/ACC20260507120132769/recent
+2026-06-06T16:34:50.554+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T16:34:50.559+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /api/transactions/ACC20260507120132769/recent
+2026-06-06T16:34:50.563+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-06T16:34:50.572+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2026-06-06T16:34:50.582+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2026-06-06T16:34:50.589+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] org.hibernate.SQL                        : 
+    select
+        t1_0.id,
+        t1_0.account_id,
+        t1_0.amount,
+        t1_0.balance_after,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.reference_account,
+        t1_0.transaction_ref,
+        t1_0.type 
+    from
+        transactions t1_0 
+    where
+        t1_0.account_id=? 
+    order by
+        t1_0.created_at desc
+2026-06-06T17:32:40.348+05:30  WARN 8868 --- [smartbank-management-system] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=24m28s479ms314µs).
+2026-06-06T18:33:05.037+05:30  WARN 8868 --- [smartbank-management-system] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=33m24s137ms981µs400ns).
+2026-06-06T18:51:36.095+05:30  WARN 8868 --- [smartbank-management-system] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m30s749ms87µs700ns).
+2026-06-06T19:13:04.344+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/auth/login
+2026-06-06T19:18:02.930+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/admin/loans/all
+2026-06-06T19:18:02.930+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/admin/loans/all
+2026-06-06T19:18:02.953+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/loans/all
+2026-06-06T19:18:03.005+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T19:18:03.020+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-06-06T19:18:03.035+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-06-06T19:18:03.036+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-06-06T19:18:03.145+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T19:18:03.149+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/admin/loans/all
+2026-06-06T19:18:03.155+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T19:18:03.156+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-06-06T19:18:03.157+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-06-06T19:18:03.157+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-06-06T19:18:03.160+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-06-06T19:18:26.173+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/auth/login
+2026-06-06T19:18:26.182+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /api/auth/login
+2026-06-06T19:18:26.277+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T19:18:26.341+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /api/auth/login
+2026-06-06T19:18:26.436+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-06T19:18:26.645+05:30  INFO 8868 --- [smartbank-management-system] [http-nio-8080-exec-5] com.bank.smartbank.service.AuthService   : User logged in: d.yagnesh555@gmail.com
+2026-06-06T19:18:26.773+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-8] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/accounts
+2026-06-06T19:18:26.773+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-6] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/accounts
+2026-06-06T19:18:26.777+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /api/accounts
+2026-06-06T19:18:26.783+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-7] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T19:18:26.788+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-7] o.s.security.web.FilterChainProxy        : Secured GET /api/accounts
+2026-06-06T19:18:26.797+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-7] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-06T19:18:26.805+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-7] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T19:18:26.825+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-7] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    left join
+        users u1_0 
+            on u1_0.id=a1_0.user_id 
+    where
+        u1_0.id=?
+2026-06-06T19:18:26.838+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /api/accounts
+2026-06-06T19:18:26.847+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-10] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/transactions/ACC20260507120132769/recent
+2026-06-06T19:18:26.849+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T19:18:26.849+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /api/transactions/ACC20260507120132769/recent
+2026-06-06T19:18:26.849+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /api/accounts
+2026-06-06T19:18:26.857+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-06T19:18:26.857+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T19:18:26.860+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /api/transactions/ACC20260507120132769/recent
+2026-06-06T19:18:26.865+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        count(*) 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T19:18:26.865+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-9] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    left join
+        users u1_0 
+            on u1_0.id=a1_0.user_id 
+    where
+        u1_0.id=?
+2026-06-06T19:18:26.886+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-06T19:18:26.896+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2026-06-06T19:18:26.896+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2026-06-06T19:18:26.915+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-1] org.hibernate.SQL                        : 
+    select
+        t1_0.id,
+        t1_0.account_id,
+        t1_0.amount,
+        t1_0.balance_after,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.reference_account,
+        t1_0.transaction_ref,
+        t1_0.type 
+    from
+        transactions t1_0 
+    where
+        t1_0.account_id=? 
+    order by
+        t1_0.created_at desc
+2026-06-06T19:18:26.922+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/transactions/ACC20260507120132769/recent
+2026-06-06T19:18:26.931+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+2026-06-06T19:18:26.935+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /api/transactions/ACC20260507120132769/recent
+2026-06-06T19:18:26.938+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        u1_0.id,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.full_name,
+        u1_0.is_verified,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-06T19:18:26.944+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2026-06-06T19:18:26.952+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.account_number,
+        a1_0.balance,
+        a1_0.created_at,
+        a1_0.status,
+        a1_0.type,
+        a1_0.user_id 
+    from
+        accounts a1_0 
+    where
+        a1_0.account_number=?
+2026-06-06T19:18:26.958+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-2] org.hibernate.SQL                        : 
+    select
+        t1_0.id,
+        t1_0.account_id,
+        t1_0.amount,
+        t1_0.balance_after,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.reference_account,
+        t1_0.transaction_ref,
+        t1_0.type 
+    from
+        transactions t1_0 
+    where
+        t1_0.account_id=? 
+    order by
+        t1_0.created_at desc
+2026-06-06T19:18:52.441+05:30 DEBUG 8868 --- [smartbank-management-system] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing OPTIONS /api/auth/login
+2026-06-06T19:19:21.953+05:30  INFO 8868 --- [smartbank-management-system] [RMI TCP Connection(114)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-06-06T19:19:21.996+05:30  INFO 8868 --- [smartbank-management-system] [RMI TCP Connection(114)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-06T19:19:22.020+05:30  INFO 8868 --- [smartbank-management-system] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-06-06T19:19:22.040+05:30  INFO 8868 --- [smartbank-management-system] [RMI TCP Connection(114)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-06T19:19:22.067+05:30  INFO 8868 --- [smartbank-management-system] [RMI TCP Connection(114)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-06T19:19:22.077+05:30  INFO 8868 --- [smartbank-management-system] [RMI TCP Connection(114)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
