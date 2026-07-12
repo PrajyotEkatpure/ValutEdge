@@ -86,7 +86,7 @@ Frontend: https://vault-edge-ui.vercel.app
 
 | Dashboard                                 | Accounts                                |
 | ----------------------------------------- | --------------------------------------- |
-| ![Dashboard](./SmartBank/screenshots/myprofile.png) | ![Accounts](./SmartBank/screenshots/accounts.png) |
+| ![Dashboard](../../SmartBank/screenshots/myprofile.png) | ![Accounts](./SmartBank/screenshots/accounts.png) |
 
 ---
 
@@ -288,16 +288,13 @@ mvn test
 
 ## 👨‍💻 Author
 
-### Yagnesh Lakshman Sai
+### Prajyot Sandip Ekatpure
 
 GitHub:
-https://github.com/yagnesh-lakshman-sai
+https://github.com/PrajyotEkatpure
 
 LinkedIn:
-https://linkedin.com/in/yagnesh-lakshman-sai
-
-Email:
-[d.yagnesh.lakshman.sai@gmail.com](mailto:d.yagnesh.lakshman.sai@gmail.com)
+https://linkedin.com/in/prajyotsekatpure
 
 ---
 
